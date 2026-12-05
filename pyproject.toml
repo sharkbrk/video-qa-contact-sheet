@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-qa-contact-sheet"
+version = "1.0.0"
+description = "Frame-accurate video QA toolkit that generates labeled shot contact sheets and runs multimodal scene-logic checks using xAI Grok Vision API."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+  "Pillow>=10.0.0",
+]
+
+[project.scripts]
+video-qa = "video_qa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

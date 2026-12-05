@@ -1,0 +1,36 @@
+{
+  "title": "Sample 2.5D Sequence — Pre-Render Visual QA (30 fps)",
+  "shots": [
+    {
+      "name": "intro_wide",
+      "frame": 15,
+      "file": "frame_0015.png",
+      "kind": "3d",
+      "light": "warm sunset",
+      "notes": "wide establishing, character grounded"
+    },
+    {
+      "name": "action_mid",
+      "frame": 120,
+      "file": "frame_0120.png",
+      "kind": "3d",
+      "light": "cool dusk",
+      "notes": "mid shot, motion arc check"
+    },
+    {
+      "name": "outro_close",
+      "frame": 270,
+      "file": "frame_0270.png",
+      "kind": "3d",
+      "light": "warm key",
+      "notes": "close-up silhouette and rim light"
+    }
+  ],
+  "issues": [
+    {
+      "shot": "action_mid",
+      "sev": "WARN",
+      "message": "check trailing foot contact on ground plane"
+    }
+  ]
+}
